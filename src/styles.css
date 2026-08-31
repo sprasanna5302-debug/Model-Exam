@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #fbf6ee; color: #261b12; }
+button, input, select { font: inherit; }
+.app { width: min(1100px, 92vw); margin: 0 auto; padding: 32px 0; }
+.hero { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding: 28px; background: #5b3f2f; color: white; border-radius: 8px; }
+.kicker { margin: 0 0 8px; color: #f7c873; font-weight: 700; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 0; max-width: 560px; font-size: clamp(2rem, 5vw, 4rem); line-height: 1; }
+.hero span { border: 1px solid #f7c873; padding: 10px 14px; border-radius: 999px; white-space: nowrap; }
+.panel { display: grid; grid-template-columns: 320px 1fr; gap: 22px; margin-top: 22px; align-items: start; }
+.form { display: grid; gap: 12px; padding: 18px; background: white; border: 1px solid #ead9c1; border-radius: 8px; }
+input, select { width: 100%; padding: 12px; border: 1px solid #c8b69f; border-radius: 6px; background: white; }
+.check { display: flex; align-items: center; gap: 8px; }
+.check input { width: auto; }
+button { border: 0; border-radius: 6px; padding: 12px 14px; background: #1f6f4a; color: white; cursor: pointer; }
+.light { background: #eee5d8; color: #261b12; }
+.danger { background: #9d2f25; }
+.error { color: #9d2f25; margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.card { background: white; border: 1px solid #ead9c1; border-left: 6px solid #d88c2b; border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: #eee5d8; }
+.card h2 { margin-bottom: 4px; font-size: 1.25rem; }
+.card p { color: #765f48; margin-bottom: 0; }
+.tag { width: fit-content; padding: 5px 9px; border-radius: 999px; background: #efe4d4; color: #6b4a28; }
+.ok { background: #dcf1e5; color: #1f6f4a; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 760px) { .hero, .panel { grid-template-columns: 1fr; display: grid; } .hero { align-items: start; } }
